@@ -1,0 +1,19 @@
+{
+  "name": "speakez-backend",
+  "version": "1.0.0",
+  "description": "SpeakEz Cloud Functions — AI analysis orchestration",
+  "main": "src/index.js",
+  "scripts": {
+    "serve": "firebase emulators:start --only functions",
+    "deploy": "firebase deploy --only functions",
+    "logs": "firebase functions:log"
+  },
+  "engines": {
+    "node": "20"
+  },
+  "dependencies": {
+    "firebase-admin": "^12.0.0",
+    "firebase-functions": "^5.0.0",
+    "@google/generative-ai": "^0.21.0"
+  }
+}

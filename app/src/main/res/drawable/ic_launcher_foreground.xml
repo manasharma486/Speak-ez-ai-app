@@ -1,0 +1,22 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Gradient background circle -->
+    <path
+        android:pathData="M54,54m-40,0a40,40 0,1 1,80 0a40,40 0,1 1,-80 0"
+        android:fillColor="#6750A4"/>
+
+    <!-- Microphone body -->
+    <path
+        android:pathData="M54,32c-3.31,0 -6,2.69 -6,6v16c0,3.31 2.69,6 6,6s6,-2.69 6,-6V38C60,34.69 57.31,32 54,32z"
+        android:fillColor="#FFFFFF"/>
+
+    <!-- Microphone arc -->
+    <path
+        android:pathData="M66,52c0,6.63 -5.37,12 -12,12s-12,-5.37 -12,-12h-3c0,7.72 5.78,14.09 13.25,14.93V72h3.5v-5.07C63.22,66.09 69,59.72 69,52H66z"
+        android:fillColor="#FFFFFF"/>
+
+</vector>

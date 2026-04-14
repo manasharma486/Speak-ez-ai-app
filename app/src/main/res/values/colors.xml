@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary brand colors -->
+    <color name="purple_500">#FF6750A4</color>
+    <color name="purple_700">#FF4F378B</color>
+    <color name="purple_200">#FFEADDFF</color>
+
+    <!-- Tonal colors -->
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+
+    <!-- Neutral -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Score colors -->
+    <color name="score_excellent">#FF4CAF50</color>
+    <color name="score_good">#FF8BC34A</color>
+    <color name="score_average">#FFFFC107</color>
+    <color name="score_needs_work">#FFFF5722</color>
+</resources>
